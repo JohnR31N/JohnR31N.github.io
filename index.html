@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>John Zhang</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+@font-face {
+  font-family: "Atkinson Hyperlegible Next";
+  src: url("fonts/AtkinsonHyperlegibleNext-latin.woff2") format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
+}
+:root { color-scheme: light dark; --bg: #ffffff; --ink: #12151d; --blue: #1f4fd8; --orange: #d9480f; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #10131a; --ink: #edf0f6; --blue: #5b8cff; --orange: #e8672a; }
+}
+body {
+  box-sizing: border-box;
+  min-height: 100vh;
+  min-height: 100svh;
+  margin: 0;
+  padding: clamp(20px, 4.6vw, 76px);
+  display: grid;
+  align-content: center;
+  background: var(--bg);
+  color: var(--ink);
+  font: 21px/1.5 "Atkinson Hyperlegible Next", "Segoe UI", system-ui, sans-serif;
+}
+h1 { margin: 0; font-size: clamp(46px, 9vw, 128px); line-height: 1.02; font-weight: 740; letter-spacing: -0.02em; }
+p { margin: 18px 0 0; }
+a {
+  color: inherit;
+  font-weight: 600;
+  text-decoration: underline 2px var(--blue);
+  text-underline-offset: 4px;
+}
+a:hover { text-decoration-color: var(--orange); }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>John Zhang</h1>
+  <p><a href="https://github.com/JohnR31N">GitHub</a></p>
+</main>
+</body>
+</html>
