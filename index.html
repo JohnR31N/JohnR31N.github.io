@@ -2,48 +2,119 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>John Zhang</title>
+<title>Junqi (John) Zhang</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Junqi (John) Zhang studies computer science and mathematics at Brandeis University.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Junqi (John) Zhang">
+<meta property="og:description" content="Computer science and mathematics at Brandeis University">
+<meta property="og:url" content="https://johnr31n.github.io/">
+<meta property="og:image" content="https://johnr31n.github.io/preview.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<style>
-@font-face {
-  font-family: "Atkinson Hyperlegible Next";
-  src: url("fonts/AtkinsonHyperlegibleNext-latin.woff2") format("woff2");
-  font-weight: 200 800;
-  font-display: swap;
-}
-:root { color-scheme: light dark; --bg: #ffffff; --ink: #12151d; --blue: #1f4fd8; --orange: #d9480f; }
-@media (prefers-color-scheme: dark) {
-  :root { --bg: #10131a; --ink: #edf0f6; --blue: #5b8cff; --orange: #e8672a; }
-}
-body {
-  box-sizing: border-box;
-  min-height: 100vh;
-  min-height: 100svh;
-  margin: 0;
-  padding: clamp(20px, 4.6vw, 76px);
-  display: grid;
-  align-content: center;
-  background: var(--bg);
-  color: var(--ink);
-  font: 21px/1.5 "Atkinson Hyperlegible Next", "Segoe UI", system-ui, sans-serif;
-}
-h1 { margin: 0; font-size: clamp(46px, 9vw, 128px); line-height: 1.02; font-weight: 740; letter-spacing: -0.02em; }
-p { margin: 18px 0 0; }
-a {
-  color: inherit;
-  font-weight: 600;
-  text-decoration: underline 2px var(--blue);
-  text-underline-offset: 4px;
-}
-a:hover { text-decoration-color: var(--orange); }
-:focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; }
-</style>
+<link rel="preload" href="fonts/AtkinsonHyperlegibleNext-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main>
-  <h1>John Zhang</h1>
-  <p><a href="https://github.com/JohnR31N">GitHub</a></p>
+
+<header>
+  <div class="wrap">
+    <h1>Junqi (John) Zhang</h1>
+    <p class="role">Computer science and mathematics at Brandeis University</p>
+    <p class="about">I do research on data-centric machine learning with <a href="https://hongfuliu.com/">Professor Hongfu&nbsp;Liu</a>. My public code is on <a href="https://github.com/JohnR31N">GitHub</a>.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section aria-labelledby="education">
+    <h2 id="education">Education</h2>
+    <div class="entries">
+      <article>
+        <h3>Brandeis University</h3>
+        <p class="when">Expected May 2027</p>
+        <p>Double major in computer science and mathematics, minor in economics. Dean’s&nbsp;List, fall&nbsp;2024.</p>
+        <p>Courses include machine learning, algorithms, advanced linear algebra, data structures, and mobile and web development.</p>
+      </article>
+    </div>
+  </section>
+
+  <section aria-labelledby="experience">
+    <h2 id="experience">Experience</h2>
+    <div class="entries">
+      <article>
+        <h3>Research assistant</h3>
+        <p class="when">2026 to now</p>
+        <p class="org">Brandeis University</p>
+        <p>I work in Professor Hongfu Liu’s group. I built the group’s training and evaluation code in JAX, which runs on TPU&nbsp;v4 machines.</p>
+      </article>
+      <article>
+        <h3>Software engineer intern</h3>
+        <p class="when">July to September 2025</p>
+        <p class="org">Vision X LLC, San Jose, California</p>
+        <p>I helped deploy and maintain <a href="https://github.com/AlphaFin-proj/AlphaFin">AlphaFin</a>, an open-source financial analysis system built on large language models. I adapted the code to run on a server and fixed problems in its packages, configuration and environment.</p>
+      </article>
+      <article>
+        <h3>Technical assistant intern</h3>
+        <p class="when">October 2023 to January 2024</p>
+        <p class="org">Mingcheng Rubber &amp; Plastic Technology, China</p>
+        <p>I wrote a Java tool that shows costs and prepares quotations, which cut quotation errors by about 11%. I also managed the company’s work on an overseas trade platform.</p>
+      </article>
+    </div>
+  </section>
+
+  <section aria-labelledby="projects">
+    <h2 id="projects">Projects</h2>
+    <div class="entries">
+      <article>
+        <h3><a href="https://github.com/JohnR31N/cs126FinalProj">Selective reconstruction for deep clustering</a></h3>
+        <p class="when">Fall 2026</p>
+        <p>A course project with Ryan Jian. We reproduce the clustering method IDEC on handwritten digits, then test on photos of house numbers whether it helps to reconstruct the digit more carefully than its background. <a href="https://github.com/JohnR31N/cs126FinalProj/blob/main/IDEC/report/report.pdf">Read the report</a>.</p>
+      </article>
+      <article>
+        <h3>Published methods in JAX</h3>
+        <p class="when">May to July 2026</p>
+        <p>My implementations of five data augmentation methods: <a href="https://github.com/JohnR31N/IF-AugNet">IF-AugNet</a>, <a href="https://github.com/JohnR31N/MetaAugment">MetaAugment</a>, <a href="https://github.com/JohnR31N/SUMix-JAX">SUMix</a>, <a href="https://github.com/JohnR31N/SaliencyMix-JAX">SaliencyMix</a> and <a href="https://github.com/JohnR31N/CutMix-JAX">CutMix</a>.</p>
+      </article>
+      <article>
+        <h3>AI finance tracker</h3>
+        <p class="when">July 2026</p>
+        <p>A finance tracking app for older adults, with FastAPI and SQL on the server and a five&#8209;page React interface.</p>
+      </article>
+      <article>
+        <h3>Market prediction on Kaggle</h3>
+        <p class="when">December 2025</p>
+        <p>For the Hull Tactical Market Prediction competition I prepared historical S&amp;P&nbsp;500 data and trained an XGBoost model to predict excess returns.</p>
+      </article>
+      <article>
+        <h3>Memo app</h3>
+        <p class="when">May 2025</p>
+        <p>A React Native app for writing, editing and deleting notes, made for a course in mobile and web development.</p>
+      </article>
+    </div>
+  </section>
+
+  <section aria-labelledby="skills">
+    <h2 id="skills">Skills</h2>
+    <dl>
+      <dt>Languages</dt>
+      <dd>Python, Java, R, JavaScript, SQL</dd>
+      <dt>Machine learning</dt>
+      <dd>JAX, PyTorch, TensorFlow</dd>
+      <dt>Web and mobile</dt>
+      <dd>React, React Native, FastAPI</dd>
+      <dt>Tools</dt>
+      <dd>TPU/XLA, LaTeX</dd>
+    </dl>
+  </section>
 </main>
+
+<footer>
+  <div class="wrap">
+    <p>Junqi (John) Zhang</p>
+    <p><a href="https://github.com/JohnR31N">GitHub</a></p>
+    <p><a href="https://github.com/JohnR31N/JohnR31N.github.io">Source of this page</a></p>
+  </div>
+</footer>
+
 </body>
 </html>
